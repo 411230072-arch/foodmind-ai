@@ -1,0 +1,30 @@
+﻿# Python files and cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+data/processed/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local backups
+app_backup*.py
+app_before_auth_backup.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
